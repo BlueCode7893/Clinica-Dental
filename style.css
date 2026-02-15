@@ -1,0 +1,113 @@
+:root {
+    --primary: #2c3e50;
+    --secondary: #3498db;
+    --success: #27ae60;
+    --danger: #e74c3c;
+    --warning: #f39c12;
+    --bg: #f4f7f6;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--primary);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#notificacion {
+    height: 25px;
+    font-weight: 600;
+    color: var(--success);
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+#seccion-formulario, #seccion-lista {
+    width: 100%;
+    max-width: 600px;
+}
+
+#formulario-cita {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+label {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #555;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    flex: 1;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--secondary);
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: transform 0.1s, background 0.3s;
+}
+
+.btn-principal {
+    background-color: var(--secondary);
+    color: white;
+    padding: 14px;
+    font-size: 1rem;
+}
+
+.btn-edit { background-color: var(--warning); color: white; padding: 8px 12px; margin-right: 5px; }
+.btn-delete { background-color: var(--danger); color: white; padding: 8px 12px; }
+
+.cita-card {
+    background: var(--white);
+    margin-bottom: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 6px solid var(--secondary);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.03);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cita-card:hover { background-color: #f9fcff; }
+
+.info-paciente strong { font-size: 1.1rem; color: var(--secondary); }
+.info-paciente p { margin: 5px 0; font-size: 0.9rem; }
+
+@media (max-width: 500px) {
+    .cita-card { flex-direction: column; align-items: flex-start; gap: 15px; }
+    .input-group { flex-direction: column; }
+}

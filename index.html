@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Dental - Gestión de Citas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🦷 Clínica Dental: Panel de Citas</h1>
+        <div id="notificacion"></div>
+    </header>
+
+    <main>
+        <section id="seccion-formulario">
+            <form id="formulario-cita">
+                <div class="input-group">
+                    <input type="text" id="nombre" placeholder="Nombre" required>
+                    <input type="text" id="apellidos" placeholder="Apellidos" required>
+                </div>
+                <div class="input-group">
+                    <label for="nacimiento">Nacimiento:</label>
+                    <input type="date" id="nacimiento" required>
+                </div>
+                <div class="input-group">
+                    <label for="fechaCita">Fecha/Hora Cita:</label>
+                    <input type="datetime-local" id="fechaCita" required>
+                </div>
+                <input type="text" id="procedimiento" placeholder="Procedimiento Dental" required>
+                <input type="text" id="profesional" placeholder="Profesional que atenderá" required>
+                
+                <button type="submit" id="btn-guardar" class="btn-principal">Agendar Cita</button>
+            </form>
+        </section>
+
+        <section id="seccion-lista">
+            <h2>Próximas Citas</h2>
+            <div id="lista-citas">
+                </div>
+        </section>
+    </main>
+    <script src="aplicacion.js"></script>
+</body>
+</html>
